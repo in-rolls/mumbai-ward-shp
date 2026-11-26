@@ -1,0 +1,15 @@
+{
+  "dataset_id": "mumbai_electoral_2025_pdf",
+  "features": 227,
+  "distinct_wards": 227,
+  "invalid_ward_records": [],
+  "empty_records": 0,
+  "overlap_area_threshold_m2": 0.01,
+  "overlap_pair_count": 0,
+  "overlaps": [],
+  "pairwise_overlap_area_m2": 0,
+  "geometry_repairs_used_for_overlap_measurement": false,
+  "source_geometry_preserved": true,
+  "shapefile_record_count_verified": true,
+  "geojson_sha256": "e457536ad74933d56f211a8d1db5535d66acaa371b47863e8f944a69f86856db"
+}

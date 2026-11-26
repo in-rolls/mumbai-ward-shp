@@ -1,0 +1,1792 @@
+{
+  "dataset_id": "mumbai_electoral_2025_gist",
+  "features": 227,
+  "distinct_wards": 227,
+  "invalid_ward_records": [],
+  "empty_records": 0,
+  "overlap_area_threshold_m2": 0.01,
+  "overlap_pair_count": 444,
+  "overlaps": [
+    {
+      "wards": ["mumbai_electoral_2025_gist:1", "mumbai_electoral_2025_gist:7"],
+      "area_m2": 266.024967274542
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:1", "mumbai_electoral_2025_gist:8"],
+      "area_m2": 18.261915633159
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:1", "mumbai_electoral_2025_gist:9"],
+      "area_m2": 678.065819885686
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:2", "mumbai_electoral_2025_gist:3"],
+      "area_m2": 1110.12570322947
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:2", "mumbai_electoral_2025_gist:6"],
+      "area_m2": 1661.69642023539
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:2", "mumbai_electoral_2025_gist:7"],
+      "area_m2": 33.9386680872839
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:3", "mumbai_electoral_2025_gist:5"],
+      "area_m2": 639.879832864454
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:3", "mumbai_electoral_2025_gist:6"],
+      "area_m2": 892.800144487723
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:4", "mumbai_electoral_2025_gist:12"],
+      "area_m2": 557.512392884731
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:5", "mumbai_electoral_2025_gist:6"],
+      "area_m2": 1491.40713857645
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:5", "mumbai_electoral_2025_gist:12"],
+      "area_m2": 221.811562894871
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:6", "mumbai_electoral_2025_gist:7"],
+      "area_m2": 0.726089866325295
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:6", "mumbai_electoral_2025_gist:8"],
+      "area_m2": 621.15961953789
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:6", "mumbai_electoral_2025_gist:11"],
+      "area_m2": 727.727304623966
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:7", "mumbai_electoral_2025_gist:8"],
+      "area_m2": 91.3676950144539
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:8", "mumbai_electoral_2025_gist:9"],
+      "area_m2": 1160.94928276214
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:8", "mumbai_electoral_2025_gist:10"],
+      "area_m2": 404.720131259225
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:9", "mumbai_electoral_2025_gist:10"],
+      "area_m2": 504.801021957889
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:9", "mumbai_electoral_2025_gist:16"],
+      "area_m2": 743.386418809971
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:9", "mumbai_electoral_2025_gist:18"],
+      "area_m2": 2641.00064936026
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:9", "mumbai_electoral_2025_gist:32"],
+      "area_m2": 1252.23423710523
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:10", "mumbai_electoral_2025_gist:15"],
+      "area_m2": 208.045203213708
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:10", "mumbai_electoral_2025_gist:16"],
+      "area_m2": 709.035302004133
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:12", "mumbai_electoral_2025_gist:25"],
+      "area_m2": 635.980579858607
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:12", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 2725.30775788806
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:13", "mumbai_electoral_2025_gist:14"],
+      "area_m2": 2155.90245407525
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:13", "mumbai_electoral_2025_gist:15"],
+      "area_m2": 186.54464099935
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:14", "mumbai_electoral_2025_gist:15"],
+      "area_m2": 702.907870221499
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:14", "mumbai_electoral_2025_gist:23"],
+      "area_m2": 241.487810887288
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:14", "mumbai_electoral_2025_gist:24"],
+      "area_m2": 1480.78963443987
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:14", "mumbai_electoral_2025_gist:25"],
+      "area_m2": 1391.51699015962
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:15", "mumbai_electoral_2025_gist:16"],
+      "area_m2": 233.680785840158
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:15", "mumbai_electoral_2025_gist:17"],
+      "area_m2": 573.338352339331
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:15", "mumbai_electoral_2025_gist:22"],
+      "area_m2": 109.347133580124
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:16", "mumbai_electoral_2025_gist:17"],
+      "area_m2": 10.462608052968
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:16", "mumbai_electoral_2025_gist:18"],
+      "area_m2": 320.024459734514
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:17", "mumbai_electoral_2025_gist:18"],
+      "area_m2": 546.80327521976
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:17", "mumbai_electoral_2025_gist:20"],
+      "area_m2": 173.074518995198
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:17", "mumbai_electoral_2025_gist:21"],
+      "area_m2": 2141.54458621382
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:17", "mumbai_electoral_2025_gist:22"],
+      "area_m2": 2160.98991812531
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:18", "mumbai_electoral_2025_gist:32"],
+      "area_m2": 62.7432822827426
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:19", "mumbai_electoral_2025_gist:20"],
+      "area_m2": 2296.94558490395
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:19", "mumbai_electoral_2025_gist:31"],
+      "area_m2": 35.4061541789302
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:19", "mumbai_electoral_2025_gist:32"],
+      "area_m2": 236.379216267315
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:20", "mumbai_electoral_2025_gist:21"],
+      "area_m2": 73.659434728062
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:20", "mumbai_electoral_2025_gist:31"],
+      "area_m2": 227.064679049421
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:21", "mumbai_electoral_2025_gist:22"],
+      "area_m2": 49.6390143565206
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:21", "mumbai_electoral_2025_gist:30"],
+      "area_m2": 923.398742526524
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:21", "mumbai_electoral_2025_gist:31"],
+      "area_m2": 561.527294967191
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:21", "mumbai_electoral_2025_gist:35"],
+      "area_m2": 381.126460750963
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:22", "mumbai_electoral_2025_gist:30"],
+      "area_m2": 1671.45191485656
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:23", "mumbai_electoral_2025_gist:24"],
+      "area_m2": 117.741363504773
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:24", "mumbai_electoral_2025_gist:25"],
+      "area_m2": 1642.52616887429
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:25", "mumbai_electoral_2025_gist:26"],
+      "area_m2": 332.920589053143
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:25", "mumbai_electoral_2025_gist:27"],
+      "area_m2": 16.4327382022975
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:25", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 5240.29868281469
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:26", "mumbai_electoral_2025_gist:27"],
+      "area_m2": 2241.12812348669
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:26", "mumbai_electoral_2025_gist:39"],
+      "area_m2": 347.087849712868
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:26", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 428.557178708413
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:27", "mumbai_electoral_2025_gist:28"],
+      "area_m2": 216.680937096044
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:27", "mumbai_electoral_2025_gist:29"],
+      "area_m2": 297.914642422316
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:27", "mumbai_electoral_2025_gist:39"],
+      "area_m2": 240.806703518051
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:28", "mumbai_electoral_2025_gist:37"],
+      "area_m2": 1.54150134401608
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:28", "mumbai_electoral_2025_gist:38"],
+      "area_m2": 118.192458774626
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:28", "mumbai_electoral_2025_gist:39"],
+      "area_m2": 16.4291976257096
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:29", "mumbai_electoral_2025_gist:37"],
+      "area_m2": 304.899446364419
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:30", "mumbai_electoral_2025_gist:35"],
+      "area_m2": 197.739690218414
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:31", "mumbai_electoral_2025_gist:32"],
+      "area_m2": 539.213016632126
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:31", "mumbai_electoral_2025_gist:35"],
+      "area_m2": 1103.00258949721
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:32", "mumbai_electoral_2025_gist:33"],
+      "area_m2": 1222.06595692471
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:32", "mumbai_electoral_2025_gist:34"],
+      "area_m2": 2454.01657068017
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:32", "mumbai_electoral_2025_gist:35"],
+      "area_m2": 201.148141485098
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:32", "mumbai_electoral_2025_gist:47"],
+      "area_m2": 10.9374884507331
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:33", "mumbai_electoral_2025_gist:34"],
+      "area_m2": 1789.69309610926
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:33", "mumbai_electoral_2025_gist:48"],
+      "area_m2": 900.231488165794
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:34", "mumbai_electoral_2025_gist:47"],
+      "area_m2": 1742.68064814447
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:35", "mumbai_electoral_2025_gist:36"],
+      "area_m2": 344.077340489959
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:35", "mumbai_electoral_2025_gist:47"],
+      "area_m2": 926.080480339887
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:36", "mumbai_electoral_2025_gist:37"],
+      "area_m2": 829.220648820091
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:36", "mumbai_electoral_2025_gist:46"],
+      "area_m2": 77.5001162379946
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:37", "mumbai_electoral_2025_gist:38"],
+      "area_m2": 612.000932122103
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:37", "mumbai_electoral_2025_gist:42"],
+      "area_m2": 364.969803394371
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:37", "mumbai_electoral_2025_gist:43"],
+      "area_m2": 24.5669112530986
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:38", "mumbai_electoral_2025_gist:39"],
+      "area_m2": 343.171365474679
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:38", "mumbai_electoral_2025_gist:40"],
+      "area_m2": 791.988911711316
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:38", "mumbai_electoral_2025_gist:42"],
+      "area_m2": 83.4127774211952
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:41"],
+      "area_m2": 796.824069187675
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:42"],
+      "area_m2": 294.427284958145
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:43"],
+      "area_m2": 301.773363151442
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:44"],
+      "area_m2": 1166.62637420329
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:52"],
+      "area_m2": 1275.93498348418
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:40", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 80.081237326561
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:41", "mumbai_electoral_2025_gist:52"],
+      "area_m2": 2803.33279276538
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:41", "mumbai_electoral_2025_gist:53"],
+      "area_m2": 467.534481109525
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:41", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 5068.85438546714
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:42", "mumbai_electoral_2025_gist:43"],
+      "area_m2": 190.11761058911
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:44", "mumbai_electoral_2025_gist:45"],
+      "area_m2": 191.634156284716
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:44", "mumbai_electoral_2025_gist:51"],
+      "area_m2": 630.312327017158
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:44", "mumbai_electoral_2025_gist:52"],
+      "area_m2": 107.460083804883
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:45", "mumbai_electoral_2025_gist:46"],
+      "area_m2": 590.325511860337
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:45", "mumbai_electoral_2025_gist:51"],
+      "area_m2": 340.909708693984
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:46", "mumbai_electoral_2025_gist:50"],
+      "area_m2": 773.687773074556
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:47", "mumbai_electoral_2025_gist:48"],
+      "area_m2": 1744.87297258229
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:47", "mumbai_electoral_2025_gist:50"],
+      "area_m2": 174.390340953515
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:48", "mumbai_electoral_2025_gist:50"],
+      "area_m2": 1394.28348647735
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:48", "mumbai_electoral_2025_gist:57"],
+      "area_m2": 19.8369847521947
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:49", "mumbai_electoral_2025_gist:57"],
+      "area_m2": 0.599720977535483
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:50", "mumbai_electoral_2025_gist:54"],
+      "area_m2": 4.66628393664142
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:50", "mumbai_electoral_2025_gist:55"],
+      "area_m2": 0.107134710316668
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:50", "mumbai_electoral_2025_gist:56"],
+      "area_m2": 1536.30150628381
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:50", "mumbai_electoral_2025_gist:57"],
+      "area_m2": 12.8571781851402
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:51", "mumbai_electoral_2025_gist:53"],
+      "area_m2": 28.6133508225991
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:51", "mumbai_electoral_2025_gist:54"],
+      "area_m2": 2163.84968673217
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:53", "mumbai_electoral_2025_gist:54"],
+      "area_m2": 455.406586551639
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:53", "mumbai_electoral_2025_gist:73"],
+      "area_m2": 1331.50114998935
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:53", "mumbai_electoral_2025_gist:74"],
+      "area_m2": 399.350214350604
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:53", "mumbai_electoral_2025_gist:103"],
+      "area_m2": 293.537691634087
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:53", "mumbai_electoral_2025_gist:121"],
+      "area_m2": 1409.01238330827
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:54", "mumbai_electoral_2025_gist:55"],
+      "area_m2": 2218.23953248457
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:54", "mumbai_electoral_2025_gist:58"],
+      "area_m2": 927.817733185504
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:55", "mumbai_electoral_2025_gist:56"],
+      "area_m2": 323.962188912842
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:57", "mumbai_electoral_2025_gist:58"],
+      "area_m2": 502.583737390238
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:57", "mumbai_electoral_2025_gist:59"],
+      "area_m2": 395.604065449335
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:57", "mumbai_electoral_2025_gist:60"],
+      "area_m2": 764.609739389584
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:57", "mumbai_electoral_2025_gist:61"],
+      "area_m2": 340.712996276343
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:57", "mumbai_electoral_2025_gist:62"],
+      "area_m2": 83.0856065387329
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:58", "mumbai_electoral_2025_gist:62"],
+      "area_m2": 2130.28067760559
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:58", "mumbai_electoral_2025_gist:72"],
+      "area_m2": 47.6378657157992
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:59", "mumbai_electoral_2025_gist:60"],
+      "area_m2": 19.9211398869801
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:60", "mumbai_electoral_2025_gist:61"],
+      "area_m2": 2986.57865380439
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:60", "mumbai_electoral_2025_gist:63"],
+      "area_m2": 1463.78317622343
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:60", "mumbai_electoral_2025_gist:68"],
+      "area_m2": 3920.05188097853
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:61", "mumbai_electoral_2025_gist:62"],
+      "area_m2": 1500.51164410591
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:62", "mumbai_electoral_2025_gist:63"],
+      "area_m2": 752.493059539187
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:62", "mumbai_electoral_2025_gist:72"],
+      "area_m2": 670.032344315139
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:63", "mumbai_electoral_2025_gist:64"],
+      "area_m2": 504.346614413487
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:63", "mumbai_electoral_2025_gist:65"],
+      "area_m2": 137.978295753354
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:63", "mumbai_electoral_2025_gist:67"],
+      "area_m2": 1277.04779071678
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:64", "mumbai_electoral_2025_gist:72"],
+      "area_m2": 713.933232254252
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:65", "mumbai_electoral_2025_gist:66"],
+      "area_m2": 537.755582708341
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:65", "mumbai_electoral_2025_gist:72"],
+      "area_m2": 541.978479894182
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:66", "mumbai_electoral_2025_gist:67"],
+      "area_m2": 914.338061716645
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:67", "mumbai_electoral_2025_gist:69"],
+      "area_m2": 755.833055541077
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:67", "mumbai_electoral_2025_gist:70"],
+      "area_m2": 2171.77144134428
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:68", "mumbai_electoral_2025_gist:69"],
+      "area_m2": 1497.14301084998
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:69", "mumbai_electoral_2025_gist:70"],
+      "area_m2": 8.23963861104128
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:69", "mumbai_electoral_2025_gist:71"],
+      "area_m2": 681.439844313508
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:70", "mumbai_electoral_2025_gist:71"],
+      "area_m2": 99.7093664901765
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:70", "mumbai_electoral_2025_gist:72"],
+      "area_m2": 32.2749367173981
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:70", "mumbai_electoral_2025_gist:80"],
+      "area_m2": 2535.7608403868
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:70", "mumbai_electoral_2025_gist:84"],
+      "area_m2": 7302.93215021948
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:71", "mumbai_electoral_2025_gist:85"],
+      "area_m2": 357.899574908239
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:71", "mumbai_electoral_2025_gist:97"],
+      "area_m2": 228.474579117727
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:71", "mumbai_electoral_2025_gist:98"],
+      "area_m2": 334.913439895188
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:71", "mumbai_electoral_2025_gist:99"],
+      "area_m2": 272.918205301521
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:72", "mumbai_electoral_2025_gist:79"],
+      "area_m2": 4.21020622290922
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:73", "mumbai_electoral_2025_gist:74"],
+      "area_m2": 710.80512570679
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:73", "mumbai_electoral_2025_gist:77"],
+      "area_m2": 739.560763908904
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:73", "mumbai_electoral_2025_gist:78"],
+      "area_m2": 349.994528442363
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:74", "mumbai_electoral_2025_gist:76"],
+      "area_m2": 1769.87859144418
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:74", "mumbai_electoral_2025_gist:77"],
+      "area_m2": 87.0352956021123
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:74", "mumbai_electoral_2025_gist:79"],
+      "area_m2": 45.4818893662756
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:74", "mumbai_electoral_2025_gist:121"],
+      "area_m2": 1220.25465042819
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:75", "mumbai_electoral_2025_gist:86"],
+      "area_m2": 233.609062220992
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:75", "mumbai_electoral_2025_gist:156"],
+      "area_m2": 2166.4148513045
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:76", "mumbai_electoral_2025_gist:81"],
+      "area_m2": 180.511329839443
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:76", "mumbai_electoral_2025_gist:82"],
+      "area_m2": 2.5643298484165
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:76", "mumbai_electoral_2025_gist:156"],
+      "area_m2": 208.143809371761
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:77", "mumbai_electoral_2025_gist:78"],
+      "area_m2": 302.767691941555
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:79", "mumbai_electoral_2025_gist:80"],
+      "area_m2": 125.572920489494
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:80", "mumbai_electoral_2025_gist:81"],
+      "area_m2": 3057.12443715815
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:80", "mumbai_electoral_2025_gist:83"],
+      "area_m2": 248.590940685068
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:80", "mumbai_electoral_2025_gist:84"],
+      "area_m2": 951.916257203612
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:82", "mumbai_electoral_2025_gist:83"],
+      "area_m2": 40.2392815867555
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:82", "mumbai_electoral_2025_gist:86"],
+      "area_m2": 785.348063520039
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:83", "mumbai_electoral_2025_gist:84"],
+      "area_m2": 87.1272810023268
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:83", "mumbai_electoral_2025_gist:86"],
+      "area_m2": 490.573736547649
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:84", "mumbai_electoral_2025_gist:85"],
+      "area_m2": 1048.33457851306
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:85", "mumbai_electoral_2025_gist:86"],
+      "area_m2": 308.141982184974
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:85", "mumbai_electoral_2025_gist:87"],
+      "area_m2": 0.0385053249503886
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:85", "mumbai_electoral_2025_gist:88"],
+      "area_m2": 88.5518610386005
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:85", "mumbai_electoral_2025_gist:97"],
+      "area_m2": 6.48533092140735
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:86", "mumbai_electoral_2025_gist:88"],
+      "area_m2": 225.774839335842
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:86", "mumbai_electoral_2025_gist:156"],
+      "area_m2": 2508.01911289942
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:86", "mumbai_electoral_2025_gist:162"],
+      "area_m2": 2468.97916159051
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:86", "mumbai_electoral_2025_gist:166"],
+      "area_m2": 1308.12384745511
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:87", "mumbai_electoral_2025_gist:88"],
+      "area_m2": 2999.56199826854
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:87", "mumbai_electoral_2025_gist:94"],
+      "area_m2": 412.245574242261
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:87", "mumbai_electoral_2025_gist:97"],
+      "area_m2": 981.606885857096
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:87", "mumbai_electoral_2025_gist:98"],
+      "area_m2": 1119.24932618358
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:88", "mumbai_electoral_2025_gist:89"],
+      "area_m2": 2.0638160600689
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:88", "mumbai_electoral_2025_gist:91"],
+      "area_m2": 238.679434445031
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:88", "mumbai_electoral_2025_gist:93"],
+      "area_m2": 958.423006883736
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:88", "mumbai_electoral_2025_gist:94"],
+      "area_m2": 1363.44465720255
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:90", "mumbai_electoral_2025_gist:91"],
+      "area_m2": 305.388258262577
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:90", "mumbai_electoral_2025_gist:166"],
+      "area_m2": 1340.92339394879
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:90", "mumbai_electoral_2025_gist:168"],
+      "area_m2": 0.0284749355781456
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:92", "mumbai_electoral_2025_gist:93"],
+      "area_m2": 738.222961721862
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:92", "mumbai_electoral_2025_gist:168"],
+      "area_m2": 1240.58150758439
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:92", "mumbai_electoral_2025_gist:183"],
+      "area_m2": 456.588344087421
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:93", "mumbai_electoral_2025_gist:94"],
+      "area_m2": 16.2050858594554
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:93", "mumbai_electoral_2025_gist:95"],
+      "area_m2": 194.438661315604
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:93", "mumbai_electoral_2025_gist:183"],
+      "area_m2": 841.661171963675
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:94", "mumbai_electoral_2025_gist:98"],
+      "area_m2": 11.6669362132524
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:95", "mumbai_electoral_2025_gist:100"],
+      "area_m2": 227.3364315222
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:96", "mumbai_electoral_2025_gist:100"],
+      "area_m2": 371.887818497513
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:96", "mumbai_electoral_2025_gist:101"],
+      "area_m2": 131.748011465585
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:96", "mumbai_electoral_2025_gist:102"],
+      "area_m2": 7.44649991622647
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:96", "mumbai_electoral_2025_gist:183"],
+      "area_m2": 370.048904426658
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:98", "mumbai_electoral_2025_gist:99"],
+      "area_m2": 2285.62381487417
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:98", "mumbai_electoral_2025_gist:100"],
+      "area_m2": 2419.63957155643
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:99", "mumbai_electoral_2025_gist:100"],
+      "area_m2": 226.268734445057
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:100", "mumbai_electoral_2025_gist:101"],
+      "area_m2": 313.959183620506
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:101", "mumbai_electoral_2025_gist:102"],
+      "area_m2": 879.89286863903
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:102", "mumbai_electoral_2025_gist:182"],
+      "area_m2": 618.12009659552
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:102", "mumbai_electoral_2025_gist:183"],
+      "area_m2": 8.43655181509995
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:103", "mumbai_electoral_2025_gist:104"],
+      "area_m2": 1345.73532596331
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:103", "mumbai_electoral_2025_gist:107"],
+      "area_m2": 72.0366032445476
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:103", "mumbai_electoral_2025_gist:108"],
+      "area_m2": 662.108052913641
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:103", "mumbai_electoral_2025_gist:109"],
+      "area_m2": 118.186391344638
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:104", "mumbai_electoral_2025_gist:105"],
+      "area_m2": 1421.15492201273
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:104", "mumbai_electoral_2025_gist:106"],
+      "area_m2": 64.6342665077578
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:104", "mumbai_electoral_2025_gist:108"],
+      "area_m2": 176.255180134349
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:104", "mumbai_electoral_2025_gist:110"],
+      "area_m2": 270.279749214304
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:105", "mumbai_electoral_2025_gist:106"],
+      "area_m2": 1533.39620588392
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:106", "mumbai_electoral_2025_gist:111"],
+      "area_m2": 768.983265533161
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:107", "mumbai_electoral_2025_gist:108"],
+      "area_m2": 860.972931267071
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:108", "mumbai_electoral_2025_gist:109"],
+      "area_m2": 562.940706822644
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:108", "mumbai_electoral_2025_gist:110"],
+      "area_m2": 1586.36409732768
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:109", "mumbai_electoral_2025_gist:110"],
+      "area_m2": 55.2287114524096
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:109", "mumbai_electoral_2025_gist:113"],
+      "area_m2": 140.143128946369
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:109", "mumbai_electoral_2025_gist:114"],
+      "area_m2": 1691.64673072477
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:109", "mumbai_electoral_2025_gist:116"],
+      "area_m2": 290.726881639589
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:109", "mumbai_electoral_2025_gist:121"],
+      "area_m2": 677.317154510219
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:110", "mumbai_electoral_2025_gist:112"],
+      "area_m2": 793.532511842244
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:110", "mumbai_electoral_2025_gist:113"],
+      "area_m2": 1912.18111026779
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:111", "mumbai_electoral_2025_gist:112"],
+      "area_m2": 1253.89702578663
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:111", "mumbai_electoral_2025_gist:117"],
+      "area_m2": 588.773641795429
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:112", "mumbai_electoral_2025_gist:113"],
+      "area_m2": 417.036985296491
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:112", "mumbai_electoral_2025_gist:115"],
+      "area_m2": 1349.11561836974
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:112", "mumbai_electoral_2025_gist:116"],
+      "area_m2": 385.421829332874
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:112", "mumbai_electoral_2025_gist:117"],
+      "area_m2": 4503.2678254582
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:113", "mumbai_electoral_2025_gist:114"],
+      "area_m2": 944.181252931669
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:114", "mumbai_electoral_2025_gist:115"],
+      "area_m2": 656.428024689643
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:114", "mumbai_electoral_2025_gist:116"],
+      "area_m2": 340.513449991395
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:115", "mumbai_electoral_2025_gist:116"],
+      "area_m2": 256.22844013682
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:116", "mumbai_electoral_2025_gist:120"],
+      "area_m2": 1696.78859491307
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:116", "mumbai_electoral_2025_gist:122"],
+      "area_m2": 11.7272776807663
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:117", "mumbai_electoral_2025_gist:118"],
+      "area_m2": 362.105612731959
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:117", "mumbai_electoral_2025_gist:120"],
+      "area_m2": 1953.42521569823
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:118", "mumbai_electoral_2025_gist:119"],
+      "area_m2": 7.96873618773788
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:118", "mumbai_electoral_2025_gist:125"],
+      "area_m2": 333.862630490159
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:119", "mumbai_electoral_2025_gist:120"],
+      "area_m2": 772.417031065563
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:120", "mumbai_electoral_2025_gist:122"],
+      "area_m2": 311.710440991338
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:120", "mumbai_electoral_2025_gist:124"],
+      "area_m2": 48.732674542624
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:121", "mumbai_electoral_2025_gist:122"],
+      "area_m2": 2536.78300331798
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:121", "mumbai_electoral_2025_gist:156"],
+      "area_m2": 1069.1641584606
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:122", "mumbai_electoral_2025_gist:123"],
+      "area_m2": 618.913307794006
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:122", "mumbai_electoral_2025_gist:124"],
+      "area_m2": 419.87998687592
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:122", "mumbai_electoral_2025_gist:156"],
+      "area_m2": 145.776622550259
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:122", "mumbai_electoral_2025_gist:157"],
+      "area_m2": 1926.65192315774
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:123", "mumbai_electoral_2025_gist:124"],
+      "area_m2": 1644.66225001014
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:123", "mumbai_electoral_2025_gist:128"],
+      "area_m2": 179.998380715947
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:123", "mumbai_electoral_2025_gist:157"],
+      "area_m2": 181.631796371499
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:124", "mumbai_electoral_2025_gist:126"],
+      "area_m2": 1027.34728776579
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:125", "mumbai_electoral_2025_gist:131"],
+      "area_m2": 230.459918874882
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:125", "mumbai_electoral_2025_gist:133"],
+      "area_m2": 521.959552585154
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:125", "mumbai_electoral_2025_gist:134"],
+      "area_m2": 2938.77163158364
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:125", "mumbai_electoral_2025_gist:135"],
+      "area_m2": 989.714393908924
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:126", "mumbai_electoral_2025_gist:127"],
+      "area_m2": 766.310390457703
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:126", "mumbai_electoral_2025_gist:130"],
+      "area_m2": 571.659355717431
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:126", "mumbai_electoral_2025_gist:131"],
+      "area_m2": 2177.80382834221
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:127", "mumbai_electoral_2025_gist:128"],
+      "area_m2": 1600.96229022062
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:127", "mumbai_electoral_2025_gist:130"],
+      "area_m2": 127.141282013333
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:128", "mumbai_electoral_2025_gist:130"],
+      "area_m2": 746.390031098834
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:128", "mumbai_electoral_2025_gist:157"],
+      "area_m2": 784.767102312417
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:128", "mumbai_electoral_2025_gist:159"],
+      "area_m2": 296.311082012948
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:128", "mumbai_electoral_2025_gist:160"],
+      "area_m2": 12.0079812750806
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:129", "mumbai_electoral_2025_gist:160"],
+      "area_m2": 741.753608772812
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:130", "mumbai_electoral_2025_gist:131"],
+      "area_m2": 1044.34297820538
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:130", "mumbai_electoral_2025_gist:132"],
+      "area_m2": 652.373608389355
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:130", "mumbai_electoral_2025_gist:164"],
+      "area_m2": 506.211697848354
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:132", "mumbai_electoral_2025_gist:164"],
+      "area_m2": 546.295269007374
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:132", "mumbai_electoral_2025_gist:169"],
+      "area_m2": 944.241076876895
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:133", "mumbai_electoral_2025_gist:134"],
+      "area_m2": 146.35621515534
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:133", "mumbai_electoral_2025_gist:139"],
+      "area_m2": 28.9820979258652
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:133", "mumbai_electoral_2025_gist:149"],
+      "area_m2": 1363.44013057187
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:134", "mumbai_electoral_2025_gist:135"],
+      "area_m2": 621.509846995863
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:134", "mumbai_electoral_2025_gist:136"],
+      "area_m2": 5.23510114008521
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:134", "mumbai_electoral_2025_gist:137"],
+      "area_m2": 1.05919554284714
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:134", "mumbai_electoral_2025_gist:138"],
+      "area_m2": 91.9911961994043
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:134", "mumbai_electoral_2025_gist:139"],
+      "area_m2": 74.4194054124743
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:135", "mumbai_electoral_2025_gist:141"],
+      "area_m2": 1465.2024857001
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:136", "mumbai_electoral_2025_gist:137"],
+      "area_m2": 429.136123009684
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:136", "mumbai_electoral_2025_gist:141"],
+      "area_m2": 618.386326324766
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:137", "mumbai_electoral_2025_gist:138"],
+      "area_m2": 368.417500075931
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:137", "mumbai_electoral_2025_gist:140"],
+      "area_m2": 3.3653062041168
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:137", "mumbai_electoral_2025_gist:141"],
+      "area_m2": 29.358815753836
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:138", "mumbai_electoral_2025_gist:140"],
+      "area_m2": 0.386895351936186
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:139", "mumbai_electoral_2025_gist:140"],
+      "area_m2": 4.34910133719736
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:139", "mumbai_electoral_2025_gist:149"],
+      "area_m2": 114.46527519873
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:139", "mumbai_electoral_2025_gist:150"],
+      "area_m2": 779.18576807023
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:139", "mumbai_electoral_2025_gist:153"],
+      "area_m2": 304.665408159104
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:140", "mumbai_electoral_2025_gist:142"],
+      "area_m2": 207.76690930784
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:140", "mumbai_electoral_2025_gist:144"],
+      "area_m2": 2427.357119425
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:141", "mumbai_electoral_2025_gist:142"],
+      "area_m2": 657.967095618298
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:142", "mumbai_electoral_2025_gist:144"],
+      "area_m2": 25.4152011272909
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:143", "mumbai_electoral_2025_gist:144"],
+      "area_m2": 497.053007080529
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:144", "mumbai_electoral_2025_gist:145"],
+      "area_m2": 794.556424025764
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:144", "mumbai_electoral_2025_gist:146"],
+      "area_m2": 2234.00868179408
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:144", "mumbai_electoral_2025_gist:153"],
+      "area_m2": 31.6523951714711
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:146", "mumbai_electoral_2025_gist:147"],
+      "area_m2": 361.741569614718
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:146", "mumbai_electoral_2025_gist:148"],
+      "area_m2": 1932.643577825
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:146", "mumbai_electoral_2025_gist:154"],
+      "area_m2": 687.665204968598
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:146", "mumbai_electoral_2025_gist:155"],
+      "area_m2": 374.287067993512
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:147", "mumbai_electoral_2025_gist:154"],
+      "area_m2": 299.2791988511
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:147", "mumbai_electoral_2025_gist:155"],
+      "area_m2": 1235.28992058797
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:148", "mumbai_electoral_2025_gist:155"],
+      "area_m2": 461.805471702193
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:149", "mumbai_electoral_2025_gist:169"],
+      "area_m2": 340.271503922815
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:151", "mumbai_electoral_2025_gist:169"],
+      "area_m2": 413.968401272956
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:152", "mumbai_electoral_2025_gist:153"],
+      "area_m2": 148.971016525675
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:152", "mumbai_electoral_2025_gist:154"],
+      "area_m2": 1056.1468388976
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:152", "mumbai_electoral_2025_gist:155"],
+      "area_m2": 481.005237192068
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:153", "mumbai_electoral_2025_gist:154"],
+      "area_m2": 497.92173760608
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:154", "mumbai_electoral_2025_gist:155"],
+      "area_m2": 82.4213538189552
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:155", "mumbai_electoral_2025_gist:170"],
+      "area_m2": 666.161440359464
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:155", "mumbai_electoral_2025_gist:173"],
+      "area_m2": 903.471745853038
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:155", "mumbai_electoral_2025_gist:174"],
+      "area_m2": 2322.11578204352
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:155", "mumbai_electoral_2025_gist:181"],
+      "area_m2": 678.485809572951
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:156", "mumbai_electoral_2025_gist:157"],
+      "area_m2": 185.272271763245
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:156", "mumbai_electoral_2025_gist:158"],
+      "area_m2": 99.6942631189678
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:156", "mumbai_electoral_2025_gist:162"],
+      "area_m2": 372.045993865271
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:157", "mumbai_electoral_2025_gist:158"],
+      "area_m2": 352.914229103723
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:157", "mumbai_electoral_2025_gist:159"],
+      "area_m2": 853.232183603768
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:158", "mumbai_electoral_2025_gist:159"],
+      "area_m2": 96.2776435519267
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:158", "mumbai_electoral_2025_gist:161"],
+      "area_m2": 8.43391684520116
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:158", "mumbai_electoral_2025_gist:162"],
+      "area_m2": 925.577950334518
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:159", "mumbai_electoral_2025_gist:160"],
+      "area_m2": 279.811633417145
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:159", "mumbai_electoral_2025_gist:161"],
+      "area_m2": 420.623976924605
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:160", "mumbai_electoral_2025_gist:161"],
+      "area_m2": 1.98675935860188
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:161", "mumbai_electoral_2025_gist:162"],
+      "area_m2": 554.091654522492
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:161", "mumbai_electoral_2025_gist:164"],
+      "area_m2": 222.461995675421
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:162", "mumbai_electoral_2025_gist:163"],
+      "area_m2": 697.076787600922
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:162", "mumbai_electoral_2025_gist:164"],
+      "area_m2": 180.926208044119
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:162", "mumbai_electoral_2025_gist:166"],
+      "area_m2": 571.874636244868
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:163", "mumbai_electoral_2025_gist:164"],
+      "area_m2": 1498.62896353526
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:164", "mumbai_electoral_2025_gist:165"],
+      "area_m2": 1277.30724907309
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:165", "mumbai_electoral_2025_gist:166"],
+      "area_m2": 640.85111066007
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:166", "mumbai_electoral_2025_gist:167"],
+      "area_m2": 73.110075853617
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:167", "mumbai_electoral_2025_gist:169"],
+      "area_m2": 536.751782032264
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:168", "mumbai_electoral_2025_gist:171"],
+      "area_m2": 1288.86687883097
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:170", "mumbai_electoral_2025_gist:171"],
+      "area_m2": 336.40690001403
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:170", "mumbai_electoral_2025_gist:173"],
+      "area_m2": 981.799384157335
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:172", "mumbai_electoral_2025_gist:173"],
+      "area_m2": 3241.25359050334
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:172", "mumbai_electoral_2025_gist:176"],
+      "area_m2": 812.51260053893
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:172", "mumbai_electoral_2025_gist:183"],
+      "area_m2": 1619.63159717161
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:172", "mumbai_electoral_2025_gist:185"],
+      "area_m2": 9890.56672651725
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:172", "mumbai_electoral_2025_gist:189"],
+      "area_m2": 1440.33629577599
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:174", "mumbai_electoral_2025_gist:180"],
+      "area_m2": 343.026121378005
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:174", "mumbai_electoral_2025_gist:181"],
+      "area_m2": 200.747688689627
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:175", "mumbai_electoral_2025_gist:176"],
+      "area_m2": 259.828222581417
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:175", "mumbai_electoral_2025_gist:177"],
+      "area_m2": 557.163850967851
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:175", "mumbai_electoral_2025_gist:179"],
+      "area_m2": 457.822706679105
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:175", "mumbai_electoral_2025_gist:180"],
+      "area_m2": 886.848944768604
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:177", "mumbai_electoral_2025_gist:179"],
+      "area_m2": 26.0997753236976
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:178", "mumbai_electoral_2025_gist:179"],
+      "area_m2": 1262.60667229844
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:178", "mumbai_electoral_2025_gist:192"],
+      "area_m2": 764.466148136871
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:178", "mumbai_electoral_2025_gist:200"],
+      "area_m2": 761.294586009549
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:178", "mumbai_electoral_2025_gist:201"],
+      "area_m2": 365.544404529506
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:179", "mumbai_electoral_2025_gist:180"],
+      "area_m2": 1285.91915680324
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:179", "mumbai_electoral_2025_gist:181"],
+      "area_m2": 331.755565997088
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:179", "mumbai_electoral_2025_gist:201"],
+      "area_m2": 2718.77384034028
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:181", "mumbai_electoral_2025_gist:201"],
+      "area_m2": 787.141198011747
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:182", "mumbai_electoral_2025_gist:190"],
+      "area_m2": 870.558213479366
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:183", "mumbai_electoral_2025_gist:184"],
+      "area_m2": 483.611214059427
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:183", "mumbai_electoral_2025_gist:187"],
+      "area_m2": 1766.0090433092
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:185", "mumbai_electoral_2025_gist:186"],
+      "area_m2": 158.136945602862
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:185", "mumbai_electoral_2025_gist:188"],
+      "area_m2": 151.638067806061
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:185", "mumbai_electoral_2025_gist:189"],
+      "area_m2": 550.289511079054
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:186", "mumbai_electoral_2025_gist:187"],
+      "area_m2": 525.723636362805
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:186", "mumbai_electoral_2025_gist:188"],
+      "area_m2": 967.265296037748
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:187", "mumbai_electoral_2025_gist:188"],
+      "area_m2": 2309.90762053631
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:187", "mumbai_electoral_2025_gist:190"],
+      "area_m2": 1172.84957028863
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:188", "mumbai_electoral_2025_gist:189"],
+      "area_m2": 459.830599161772
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:189", "mumbai_electoral_2025_gist:190"],
+      "area_m2": 0.222472436594815
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:189", "mumbai_electoral_2025_gist:191"],
+      "area_m2": 44.5894224796525
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:191", "mumbai_electoral_2025_gist:192"],
+      "area_m2": 386.913198550245
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:191", "mumbai_electoral_2025_gist:194"],
+      "area_m2": 1621.56361890623
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:192", "mumbai_electoral_2025_gist:194"],
+      "area_m2": 370.382604605632
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:192", "mumbai_electoral_2025_gist:200"],
+      "area_m2": 1417.36750003604
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:193", "mumbai_electoral_2025_gist:194"],
+      "area_m2": 1434.86723658597
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:193", "mumbai_electoral_2025_gist:196"],
+      "area_m2": 1608.08335479654
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:194", "mumbai_electoral_2025_gist:195"],
+      "area_m2": 17.3064075761857
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:194", "mumbai_electoral_2025_gist:196"],
+      "area_m2": 90.7808693563435
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:194", "mumbai_electoral_2025_gist:200"],
+      "area_m2": 15.5220194198302
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:194", "mumbai_electoral_2025_gist:203"],
+      "area_m2": 49.1265344783155
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:195", "mumbai_electoral_2025_gist:198"],
+      "area_m2": 9.04578964684563
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:197", "mumbai_electoral_2025_gist:214"],
+      "area_m2": 555.894439749233
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:198", "mumbai_electoral_2025_gist:199"],
+      "area_m2": 359.082165747057
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:199", "mumbai_electoral_2025_gist:203"],
+      "area_m2": 1747.71600661721
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:199", "mumbai_electoral_2025_gist:207"],
+      "area_m2": 62.4903760775127
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:200", "mumbai_electoral_2025_gist:202"],
+      "area_m2": 1142.56016206502
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:201", "mumbai_electoral_2025_gist:202"],
+      "area_m2": 676.674983296371
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:201", "mumbai_electoral_2025_gist:206"],
+      "area_m2": 356.775713410239
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:202", "mumbai_electoral_2025_gist:203"],
+      "area_m2": 116.02916297651
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:202", "mumbai_electoral_2025_gist:204"],
+      "area_m2": 110.466875505915
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:202", "mumbai_electoral_2025_gist:205"],
+      "area_m2": 696.551428660103
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:202", "mumbai_electoral_2025_gist:206"],
+      "area_m2": 179.282387472776
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:203", "mumbai_electoral_2025_gist:207"],
+      "area_m2": 110.431140312447
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:204", "mumbai_electoral_2025_gist:205"],
+      "area_m2": 1071.88156793733
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:205", "mumbai_electoral_2025_gist:206"],
+      "area_m2": 43.3232552214601
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:206", "mumbai_electoral_2025_gist:208"],
+      "area_m2": 2595.78014978585
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:206", "mumbai_electoral_2025_gist:209"],
+      "area_m2": 444.73945640982
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:208", "mumbai_electoral_2025_gist:210"],
+      "area_m2": 610.316733773825
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:209", "mumbai_electoral_2025_gist:223"],
+      "area_m2": 708.778516396284
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:210", "mumbai_electoral_2025_gist:211"],
+      "area_m2": 1357.29984580592
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:210", "mumbai_electoral_2025_gist:223"],
+      "area_m2": 111.915537782384
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:211", "mumbai_electoral_2025_gist:216"],
+      "area_m2": 24.4842463986559
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:212", "mumbai_electoral_2025_gist:215"],
+      "area_m2": 732.059052022022
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:212", "mumbai_electoral_2025_gist:216"],
+      "area_m2": 34.1659767599506
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:213", "mumbai_electoral_2025_gist:216"],
+      "area_m2": 986.151008174767
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:213", "mumbai_electoral_2025_gist:220"],
+      "area_m2": 1571.42891770523
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:214", "mumbai_electoral_2025_gist:215"],
+      "area_m2": 1774.46868844798
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:214", "mumbai_electoral_2025_gist:217"],
+      "area_m2": 983.584651050911
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:214", "mumbai_electoral_2025_gist:219"],
+      "area_m2": 157.250218993318
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:215", "mumbai_electoral_2025_gist:216"],
+      "area_m2": 570.885392355943
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:215", "mumbai_electoral_2025_gist:217"],
+      "area_m2": 656.380986632685
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:216", "mumbai_electoral_2025_gist:220"],
+      "area_m2": 430.018018858079
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:217", "mumbai_electoral_2025_gist:218"],
+      "area_m2": 2324.60478309421
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:217", "mumbai_electoral_2025_gist:219"],
+      "area_m2": 207.506633824335
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:217", "mumbai_electoral_2025_gist:220"],
+      "area_m2": 4.84264437353436
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:218", "mumbai_electoral_2025_gist:220"],
+      "area_m2": 654.865559445391
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:218", "mumbai_electoral_2025_gist:221"],
+      "area_m2": 699.235729177831
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:218", "mumbai_electoral_2025_gist:222"],
+      "area_m2": 94.7869229342675
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:220", "mumbai_electoral_2025_gist:221"],
+      "area_m2": 422.10439047397
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:221", "mumbai_electoral_2025_gist:222"],
+      "area_m2": 442.594114581673
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:221", "mumbai_electoral_2025_gist:224"],
+      "area_m2": 590.773495853813
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:221", "mumbai_electoral_2025_gist:225"],
+      "area_m2": 1895.16803259907
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:222", "mumbai_electoral_2025_gist:225"],
+      "area_m2": 58.1321871613915
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:223", "mumbai_electoral_2025_gist:224"],
+      "area_m2": 361.174348961331
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:224", "mumbai_electoral_2025_gist:225"],
+      "area_m2": 862.162499608468
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:225", "mumbai_electoral_2025_gist:226"],
+      "area_m2": 852.607317814467
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:225", "mumbai_electoral_2025_gist:227"],
+      "area_m2": 1414.93910261051
+    },
+    {
+      "wards": ["mumbai_electoral_2025_gist:226", "mumbai_electoral_2025_gist:227"],
+      "area_m2": 1485.6174397019
+    }
+  ],
+  "pairwise_overlap_area_m2": 347639.768566664,
+  "geometry_repairs_used_for_overlap_measurement": false,
+  "source_geometry_preserved": true,
+  "shapefile_record_count_verified": true,
+  "geojson_sha256": "65c579128d59c737aa8b162cdad54babc412a86e9ca76d47859b0eb4f58ebd2b"
+}
