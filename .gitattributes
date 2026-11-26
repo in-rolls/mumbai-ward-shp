@@ -1,0 +1,11 @@
+*.md text eol=lf
+*.R text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.geojson -diff
+*.shp binary
+*.shx binary
+*.dbf binary
+*.pdf binary
+data/boundaries/**/source/** binary
+**/source/LICENSE.txt text eol=lf diff

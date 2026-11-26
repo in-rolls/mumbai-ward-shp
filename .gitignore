@@ -1,0 +1,23 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+data/observations/
+data/public_goods/
+data/derived/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pem
+*.key
+*.log
+dist/
+
+# Local distribution archives
+*-ready.zip
+
+.Rhistory
+.RData
+.Rproj.user/
+.R-library/

@@ -1,0 +1,7 @@
+Package: missingWomenShp
+Title: Municipal Ward Boundaries and Election Results
+Version: 1.0.0
+Description: Ward boundaries, official municipal election results, and coordinate assignment for the missing-women study.
+Depends: R (>= 4.1.0)
+Imports: sf, jsonlite, digest, pdftools
+Encoding: UTF-8
