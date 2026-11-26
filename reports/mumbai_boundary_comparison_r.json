@@ -1,0 +1,14 @@
+{
+  "datasets": ["mumbai_electoral_2025_pdf", "mumbai_electoral_2025_gist"],
+  "metric_crs": "EPSG:32643",
+  "ward_count": 227,
+  "coverage_iou": 0.997243302332829,
+  "weighted_ward_iou": 0.984081058968589,
+  "median_ward_iou": 0.981739383067627,
+  "minimum_ward_iou": 0.920679190668626,
+  "median_centroid_distance_m": 5.2593379424725,
+  "input_sha256": {
+    "mumbai_electoral_2025_pdf": "e457536ad74933d56f211a8d1db5535d66acaa371b47863e8f944a69f86856db",
+    "mumbai_electoral_2025_gist": "65c579128d59c737aa8b162cdad54babc412a86e9ca76d47859b0eb4f58ebd2b"
+  }
+}

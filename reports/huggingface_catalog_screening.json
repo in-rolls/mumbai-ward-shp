@@ -1,0 +1,25 @@
+{
+  "catalog_url": "https://huggingface.co/datasets/ixrbhii/indian-shapefiles/blob/d71ef17ddb25dd09c409fc6b224357dfef8b0803/catalog.json",
+  "checked_as_of": "2026-11-25",
+  "entries": [
+    {
+      "path": "METROPOLITAN CITIES/DELHI.geojson",
+      "features": 273,
+      "eligible": false,
+      "reason": "Feature scheme is not the latest municipal election geography for the named city."
+    },
+    {
+      "path": "METROPOLITAN CITIES/MUMBAI.geojson",
+      "features": 28,
+      "eligible": false,
+      "reason": "Feature scheme is not the latest municipal election geography for the named city."
+    },
+    {
+      "path": "METROPOLITAN CITIES/NAVI MUMBAI.geojson",
+      "features": 111,
+      "eligible": false,
+      "reason": "Feature scheme is not the latest municipal election geography for the named city."
+    }
+  ],
+  "navi_mumbai_actual_geojson_feature_count": 111
+}

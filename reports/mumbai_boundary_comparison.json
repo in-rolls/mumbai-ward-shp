@@ -1,0 +1,36 @@
+{
+  "datasets": [
+    "mumbai_electoral_2025_pdf",
+    "mumbai_electoral_2025_gist"
+  ],
+  "input_sha256": {
+    "mumbai_electoral_2025_pdf": "e457536ad74933d56f211a8d1db5535d66acaa371b47863e8f944a69f86856db",
+    "mumbai_electoral_2025_gist": "65c579128d59c737aa8b162cdad54babc412a86e9ca76d47859b0eb4f58ebd2b"
+  },
+  "metric_crs": "EPSG:32643",
+  "ward_count": 227,
+  "pdf_coverage_km2": 473.55347582036916,
+  "gist_coverage_km2": 473.042364143635,
+  "coverage_intersection_km2": 472.64464991202124,
+  "coverage_symmetric_difference_km2": 1.3065401399614192,
+  "coverage_iou": 0.9972433023328459,
+  "weighted_ward_iou": 0.9840810589686062,
+  "median_ward_iou": 0.9817393830677749,
+  "minimum_ward_iou": 0.920679190668369,
+  "median_centroid_distance_m": 5.259337942472505,
+  "maximum_centroid_distance_m": 16.32307790877787,
+  "median_vertex_hausdorff_m": 13.513719633944856,
+  "maximum_vertex_hausdorff_m": 49.428581844826766,
+  "wards_above_95_percent_iou": 217,
+  "gist_overlap_pair_count": 444,
+  "gist_pairwise_overlap_sum_km2": 0.34763976856663126,
+  "gist_duplicate_coverage_km2": 0.34761822116959096,
+  "gist_duplicate_coverage_share": 0.0007348564262291736,
+  "largest_gist_pair_overlap": {
+    "wards": [
+      172,
+      185
+    ],
+    "area_m2": 9890.566726520381
+  }
+}
