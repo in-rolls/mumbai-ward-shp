@@ -1,0 +1,28 @@
+{
+  "dataset_id": "mumbai_electoral_2025_pdf",
+  "city": "mumbai",
+  "boundary_type": "electoral",
+  "boundary_vintage": "2025-10-03",
+  "election_years": [
+    2026
+  ],
+  "role": "working_layer",
+  "status": "derived_review",
+  "id_field": "WARD_NO",
+  "name_field": null,
+  "source_url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Assessment%20And%20Collection%20%28Election%29/Docs/Election%20Department/BMC%20General%20Election%202025/Ward%20Formation/Final/Final%20Prabhag%20Maps%202025/BMC%20All%20Final%20Prabhag%20in%20One%20Map_2025.pdf",
+  "attribution": "BMC / State Election Commission, Maharashtra; georeferencing reference: Abhijit Ekbote / CityResource",
+  "licence": "No explicit reuse licence located in source map",
+  "notes": "Vector paths extracted from final 2025 PDF; approximate georeferencing to CityResource tiles; narrow seams partitioned. Review wards 118/125 and the small coastal component assigned to 9. Not an official GIS release.",
+  "directory": "data/boundaries/mumbai_electoral_2025_pdf",
+  "source_sha256": "0ee5fbe07d94d5cb89f54b5d60a0fa310c81f150e0ea34f099b50570de6e8e60",
+  "source_filename": "bmc_electoral_wards_2026.geojson",
+  "crs": "EPSG:4326",
+  "crs_basis": "Source GeoJSON longitude/latitude or source WGS84 PRJ",
+  "geojson": "data/boundaries/mumbai_electoral_2025_pdf/wards.geojson",
+  "shapefile": "data/boundaries/mumbai_electoral_2025_pdf/wards.shp",
+  "feature_count": 227,
+  "unique_ward_count": 227,
+  "invalid_geometry_count": 0,
+  "latest_election_eligible": true
+}
