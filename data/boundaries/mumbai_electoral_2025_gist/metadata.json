@@ -1,0 +1,28 @@
+{
+  "dataset_id": "mumbai_electoral_2025_gist",
+  "city": "mumbai",
+  "boundary_type": "electoral",
+  "boundary_vintage": "2025-10-03",
+  "election_years": [
+    2026
+  ],
+  "role": "external_reference",
+  "status": "overlapping_source",
+  "id_field": "WARD_NO",
+  "name_field": null,
+  "source_url": "https://gist.github.com/shijithpk/5b3e01d9f576f5b3008737a4a817d008",
+  "attribution": "shijithpk / Shijith Kunhitty; author cites official final BMC 2025 map",
+  "licence": "No explicit reuse licence stated in Gist",
+  "notes": "Pre-existing January 2026 TopoJSON, decoded without geometry repairs. All 227 polygons valid individually; adjacent ward strips overlap. Use as a sensitivity check, not independent geographic ground truth.",
+  "directory": "data/boundaries/mumbai_electoral_2025_gist",
+  "source_sha256": "96a1fcf7b238ac35b5fc5ac22f646c577f534d696e4fedd0ec49525dc70b1c82",
+  "source_filename": "bmc_wards_2026_shijithpk.geojson",
+  "crs": "EPSG:4326",
+  "crs_basis": "Source GeoJSON longitude/latitude or source WGS84 PRJ",
+  "geojson": "data/boundaries/mumbai_electoral_2025_gist/wards.geojson",
+  "shapefile": "data/boundaries/mumbai_electoral_2025_gist/wards.shp",
+  "feature_count": 227,
+  "unique_ward_count": 227,
+  "invalid_geometry_count": 0,
+  "latest_election_eligible": true
+}
