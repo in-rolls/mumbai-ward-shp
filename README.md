@@ -8,6 +8,8 @@ Municipal ward boundaries for studying women's presence in Mumbai public spaces.
 
 **Official sources:** the [State Election Commission, Maharashtra](https://mahasecelec.in/Forms/Admin/DownloadUploadDocument.aspx), Brihanmumbai **Result** and **Elected Candidates with Party Affiliation** downloads. The [19 January 2026 official gazette](data/elections/mumbai_2026/source/official_results_gazette_2026-01-19.pdf) and [SEC Statement 7](data/elections/mumbai_2026/source/sec_statement_7.pdf) are preserved. All winners' votes and parties reconcile across both. Reported gender codes and the ward 119 margin contain source issues documented in the [results README](data/elections/mumbai_2026/README.md).
 
+**Women's reservation lottery:** The SEC order of 29 October 2025 specifies that women's reserved seats are allocated by drawing lots within the relevant reservation categories (sections 8–9, PDF page 6; Appendix 8, pages 19–20). We can use reservation assignment to study differences in women's missingness and public goods provision between women-reserved and other eligible wards within each drawing pool. Elected councillor gender and party are recorded separately. See the [preserved SEC order](data/elections/mumbai_2026/source/sec_reservation_order_2025-10-29.pdf#page=6) and [English translations with exact PDF locations](docs/mumbai_reservation_translation.md).
+
 ## Boundary coverage
 
 | City | Status |
