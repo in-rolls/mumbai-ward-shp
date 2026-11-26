@@ -1,0 +1,95 @@
+{
+  "title": "Mumbai municipal election results, 15 January 2026",
+  "record_unit": "One elected councillor per electoral ward at the January 2026 election",
+  "record_count": 227,
+  "source_authority": "State Election Commission, Maharashtra / Brihanmumbai Municipal Corporation",
+  "official_source_url": "https://mahasecelec.in/Forms/Admin/DownloadUploadDocument.aspx",
+  "download_selection": "MUNICIPAL CORPORATION > Brihanmumbai",
+  "sources": [
+    {
+      "file": "data/elections/mumbai_2026/source/official_results_gazette_2026-01-19.pdf",
+      "download_column": "Result",
+      "original_filename": "Brihanmumbai.pdf",
+      "document": "Maharashtra Government Gazette, Extraordinary Part II, No. 11, 19 January 2026",
+      "notification": "MGC/F/9591/2025-26",
+      "sha256": "df7771111f020b151605387e498dacd9365b76e083c0d2d918945f20ee405712",
+      "fields": [
+        "winning candidate",
+        "party",
+        "valid votes"
+      ]
+    },
+    {
+      "file": "data/elections/mumbai_2026/source/sec_statement_7.pdf",
+      "download_column": "Elected Candidates with Party Affiliation",
+      "original_filename": "BMC.pdf",
+      "document": "Statement 7: Elected Candidates with Party Affiliation, Municipal Corporation General Election 2026",
+      "sha256": "bb2a5e451b26b3efae5c3730180e648c4232e228b6689e42ab92a050d0a9cef1",
+      "fields": [
+        "English candidate names",
+        "reported gender",
+        "reservation",
+        "winner and runner-up parties and votes",
+        "reported margin"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "winning_votes_match_gazette": 227,
+    "winning_parties_match_gazette": 227
+  },
+  "source_issues": {
+    "winner_gender_reservation_conflict_wards": [
+      186,
+      212
+    ],
+    "margin_mismatch_wards": [
+      119
+    ],
+    "gender_note": "Gender codes retain the published Statement 7 values and are not independently verified against candidate affidavits. The reservation conflict flag detects internal inconsistencies, not all possible gender miscoding.",
+    "margin_note": "margin_votes is winner_votes minus runner_up_votes; margin_votes_reported preserves the source value."
+  },
+  "party_codes": {
+    "BJP": "Bharatiya Janata Party",
+    "SS": "Shiv Sena",
+    "SS-UBT": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "INC": "Indian National Congress",
+    "AIMIM": "All India Majlis-e-Ittehadul Muslimeen",
+    "MNS": "Maharashtra Navnirman Sena",
+    "NCP": "Nationalist Congress Party",
+    "SP": "Samajwadi Party",
+    "NCP-SP": "Nationalist Congress Party - Sharadchandra Pawar",
+    "IND": "Independent",
+    "VBA": "Vanchit Bahujan Aghadi",
+    "JPP": "Jan Parivartan Party",
+    "ABS": "Akhil Bharatiya Sena"
+  },
+  "party_seats": {
+    "AIMIM": 8,
+    "BJP": 89,
+    "INC": 24,
+    "MNS": 6,
+    "NCP": 3,
+    "NCP-SP": 1,
+    "SP": 2,
+    "SS": 29,
+    "SS-UBT": 65
+  },
+  "geometry": {
+    "boundary_dataset": "mumbai_electoral_2025_pdf",
+    "boundary_file": "data/boundaries/mumbai_electoral_2025_pdf/wards.shp",
+    "boundary_geojson_sha256": "e457536ad74933d56f211a8d1db5535d66acaa371b47863e8f944a69f86856db",
+    "join": "Official ward number to boundary ward_no, one to one",
+    "coordinate_crs": "EPSG:4326",
+    "centroid_computation_crs": "EPSG:32643",
+    "coordinate_meaning": "Projected area centroid of the ward polygon",
+    "status": "Derived georeferenced boundaries; not an official GIS release"
+  },
+  "rebuild": {
+    "language": "R",
+    "pdf_extractor": "pdftools",
+    "winning_vote_totals_verified_against_gazette": 227,
+    "geometry_join": "One to one by ward_no",
+    "date": "2026-11-25"
+  }
+}
