@@ -1,0 +1,4 @@
+observation_id,longitude,latitude
+example_mumbai,72.8777,19.0760
+example_outside,0,0
+example_invalid,,19.0760
