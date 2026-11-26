@@ -1,0 +1,28 @@
+{
+  "dataset_id": "mumbai_electoral_2025_shetty",
+  "city": "mumbai",
+  "boundary_type": "electoral",
+  "boundary_vintage": "2025-10-03",
+  "election_years": [
+    2026
+  ],
+  "role": "external_reference",
+  "status": "invalid_source_geometries",
+  "id_field": "note",
+  "name_field": null,
+  "source_url": "https://github.com/shetty-ansh/mumbai2025-wardoutline",
+  "attribution": "Ansh Shetty; manually drawn using Abhijit Ekbote / CityResource map",
+  "licence": "No explicit licence stated in inspected repository",
+  "notes": "228 source polygon records across all 227 ward IDs; ward 49 has two parts. Seven invalid source polygons are preserved.",
+  "directory": "data/boundaries/mumbai_electoral_2025_shetty",
+  "source_sha256": "2df2134bd815add45bfad0f36c4973613914ea775fec987b886c3a039e7c0ee5",
+  "source_filename": "2025-ward-data.geojson",
+  "crs": "EPSG:4326",
+  "crs_basis": "Source GeoJSON longitude/latitude or source WGS84 PRJ",
+  "geojson": "data/boundaries/mumbai_electoral_2025_shetty/wards.geojson",
+  "shapefile": "data/boundaries/mumbai_electoral_2025_shetty/wards.shp",
+  "feature_count": 228,
+  "unique_ward_count": 227,
+  "invalid_geometry_count": 7,
+  "latest_election_eligible": true
+}
