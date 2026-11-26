@@ -10,6 +10,8 @@ The live and archived PDFs are identical: 26 pages; SHA-256 `f0abc9c1ea428bb4a29
 
 ## Relevant provisions
 
+[English translations of the relevant Marathi passages, with exact PDF locations](mumbai_reservation_translation.md) accompany the summary below.
+
 The following is a summary translated from Marathi. Page numbers refer to the PDF pages.
 
 | Provision | Page | Content |
