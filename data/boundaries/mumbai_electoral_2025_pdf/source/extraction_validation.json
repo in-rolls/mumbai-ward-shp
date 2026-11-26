@@ -1,0 +1,36 @@
+{
+  "feature_count": 227,
+  "ward_numbers_complete": true,
+  "crs": "EPSG:4326",
+  "election_date": "2026-01-15",
+  "delimitation_approval_date": "2025-10-03",
+  "invalid_geometries": 0,
+  "empty_geometries": 0,
+  "overlap_pairs_above_0_01_m2": [],
+  "interior_holes": 0,
+  "total_area_km2": 473.5534758203688,
+  "population_totals_2011": {
+    "total": 12442373,
+    "SC": 803236,
+    "ST": 129653
+  },
+  "source_pdf_sha256": "3588e13f117847f42b770c15049a322ba8085a9051836af88764e86e59853b2e",
+  "source_pdf_url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Assessment%20And%20Collection%20%28Election%29/Docs/Election%20Department/BMC%20General%20Election%202025/Ward%20Formation/Final/Final%20Prabhag%20Maps%202025/BMC%20All%20Final%20Prabhag%20in%20One%20Map_2025.pdf",
+  "georeference_reference": "https://cityresource.in/councillorwards2025/",
+  "georeference_rms_m": 3.1276314830792438,
+  "georeference_95th_percentile_m": 5.409326163726185,
+  "georeference_retained_matches": 1212,
+  "georeference_tile_count": 15,
+  "seam_face_count": 132,
+  "seam_repair_total_area_m2": 25958.816040327652,
+  "largest_seam_area_m2": 12360.386914975374,
+  "largest_seam_inradius_m": 24.40163329255691,
+  "seam_assignment": "Each planar overlap/gap face assigned to the candidate ward with the nearest printed ward-label point; small ambiguous boundary strips are inferred, not officially surveyed.",
+  "review_wards": [
+    118,
+    125
+  ],
+  "unlabelled_coastal_component_attached_to_ward": 9,
+  "accuracy_note": "Residuals measure registration against CityResource tiles of the same PDF. They do not establish absolute positional accuracy or independent agreement with official GIS geometry.",
+  "source_pdf_layer_name": "Ward2022 (internal name retained in the officially published final 2025 PDF)"
+}
