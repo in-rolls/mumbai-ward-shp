@@ -1,0 +1,228 @@
+ward_num,vibhag_admin_ward,category,major_landmarks,best_assembly_seat_match,party_2017
+1,R North,Backward Class of Citizens (Women),"Ganpat Patil Nagar, Borivali RTO, Dahisar River & I.C. Colony",Dahisar,SHS
+2,R North,General Category (Women),"Avadhut Nagar, Anand Nagar, N. L. Complex & Sudhindra Nagar",Dahisar,BJP
+3,R North,General Category,"Ketkipada, Dharkhadi, Dimond Industrial Estate, Vaishali Nagar and Dahisar Check Naka ,Avanya Building",Magathane,SHS
+4,R North,Backward Class of Citizens,"Ghartan Pada, Kokani Pada, Ekta Nagar & Rawal Pada",Magathane,SHS
+5,R North,General Category,"Ashokvan, Chogle Nagar, Ganesh Nagar, Chintamani Nagar & S.T. Depot",Magathane,SHS
+6,R North,Backward Class of Citizens (Women),"Ratan Nagar, Ambewadi, Ovari Pada, Maratha Colony and Manav Kalyan Kendra",Magathane,SHS
+7,R North,General Category,"Dahisar River, Nava Gaon & Kandar Pada",Dahisar,SHS
+8,R North,General Category (Women),"Marry Emaculate School, St. Fransis School, Bhagvati Hospital, LIC Colony & Mandpeshwar Colony",Dahisar,BJP
+9,R Central,General Category,"M.H.B. Colony, Gorai 2, Gorai Gaon, Pagoda, Gokhale College",Borivali,INC
+10,R Central,Backward Class of Citizens,"Govind Nagar, Yogi Nagar C.K.P. Colony, Pai Nagar, Eksar",Dahisar,BJP
+11,R Central,Backward Class of Citizens (Women),"Daulat Nagar, Shrikrishna Nagar, Abhinav Nagar, Kaju Pada",Magathane,SHS
+12,R Central,Backward Class of Citizens (Women),"National Park, Kulup Wadi, Tata Power House, Magathane Bus Depot",Magathane,SHS
+13,R Central,Backward Class of Citizens (Women),"Borivali Station, Asra Colony, Omkareshwar Mandir, Sukurwadi, Dattapada",Magathane,BJP
+14,R Central,General Category (Women),"Rajendra Nagar, F.C.I, Khatao Estate, Sanskruti Complex",Magathane,BJP
+15,R Central,General Category (Women),"Saibaba Nagar, Kora Kendra, Veer Savarkar Garden, Prabhodankar Thakre Theatre",Borivali,BJP
+16,R Central,General Category (Women),"Vazira Naka, Don Bosco High school, Ganesh Mandir, Gorai-1",Borivali,BJP
+17,R Central,General Category (Women),"Poisar Bus Depot, Satya Nagar, Chikuwadi, Puneet Nagar",Borivali,BJP
+18,R Central,Backward Class of Citizens (Women),"Charkop Sector 4, 5 & 9 and Theam Park Garden",Borivali,SHS
+19,R South,Backward Class of Citizens (Women),"Charkop Gaon, Charkop Industry, Charkop Sector No.1, Bundar Pakhadi",Charkop,SHS
+20,R South,General Category,"Sahyadri Nagar, Ganesh Nagar, Bundar pakhadi",Charkop,BJP
+21,R South,General Category (Women),"Mahavir Nagar, Dahanukar Wadi, Shravan Nagar",Charkop,BJP
+22,R South,General Category,"Parekh Nagar, Sunderpada, Kandivali Gaonthan, Poisar Gymkhana",Charkop,BJP
+23,R South,General Category,"Ryan International School, St.Lawrence High School, Gaondevi, Janata Nagar-Poisar (East)",Kandivali East,BJP
+24,R South,General Category (Women),"Defence Colony, Akurli Industrial Estate, Kandivali Railway Yard, Thakur Complex",Magathane,BJP
+25,R South,General Category,"Thakur College, Janupada, Chunapada, Thakur Village",Magathane,SHS
+26,R South,Scheduled Caste,"Singh Estate, Laxmi Nagar.Gautam Nagar, Damu Nagar",Magathane,BJP
+27,R South,Backward Class of Citizens (Women),"Mahindra & Mahindra Company, Narsi Pada, Lokhandwala Township, MHADA Colony",Magathane,BJP
+28,R South,General Category (Women),"Hanuman Nagar, Vadarpada",Kandivali East,INC
+29,R South,General Category,"Ashok Nagar, Akurli Nagar, Times of India, Sports Authority of India",Kandivali East,BJP
+30,R South,General Category,"Bhadran Nagar, Shankarwadi, Iraniwadi",Charkop,BJP
+31,R South,General Category (Women),"Ekta Nagar, Nilkanth Nagar",Charkop,BJP
+32,P North,Backward Class of Citizens (Women),"Manori Island, Aakashwani, Jankalyan Nagar, Bafira Nagar",Borivali,INC
+33,P North,Backward Class of Citizens (Women),"Rathodi, Aazad Nagar, Valnai Gaon, Aazmi Nagar",Malad West,INC
+34,P North,General Category,"BMC Colony, Old Collector Compound, Malvani Police Station",Malad West,INC
+35,P North,General Category,"Aadarsh Dugdhalay, Domnic Colony, Meeth Chowky.Goraswadi",Malad West,BJP
+36,P East,General Category,"Pushpa Park Gautam Nagar, , C.O.D., Shantaram Talao, Raheja Complex",Kandivali East,BJP
+37,P East,General Category (Women),"Tanaji Nagar, Kurar Village, St. Joseph High School",Dindoshi,BJP
+38,P East,General Category (Women),"Tanaji Nagar, Maharani Saibai Vidyamandir, Nutan Vidyamandir",Dindoshi,SHS
+39,P East,General Category (Women),"Gokul Nagar, Durga Nagar",Magathane,SHS
+40,P East,General Category,"Sankalp Colony, Nagari Niwara Mira Nagar, Banjarapada, Dindoshi Court",Dindoshi,SHS
+41,P East,Backward Class of Citizens,"Nagari Niwara, Santosh Nagar, Indira Gandhi Development Institute",Mulund,IND
+42,P East,General Category (Women),"Pimparipada, Ambapada, Maharshi Shankar Buva Salvi Ground, Shivsrushti Seva Soc",Dindoshi,NCP
+43,P East,General Category,"Pathan Wadi, Shantaram Talav, Triveni Nagar, Kokani Pada, Parekh Nagar Complex, Shree Shiv Shakti CHS Complex",Dindoshi,BJP
+44,P East,General Category (Women),"Raheja Township, Dindoshi Bus Depot, MHB Colony",Dindoshi,BJP
+45,P East,Backward Class of Citizens,"Lower Govind Nagar, Ram Leela Maidan. , Dhobi Ghat, Nav Jeevan High School, M W Desai Hospital",Kandivali East,BJP
+46,P North,Backward Class of Citizens (Women),"Mamaletdar Wadi, Navy Nagar, Somwar Bazar",Kandivali East,BJP
+47,P North,General Category,"Kanchpada, Evershine Nagar, Goregaon Sports Club, Bhujavale Talao",Malad West,BJP
+48,P North,General Category,"New Collector Compound, Samana Nagar, Gaikwad Nagar, Malvani Bus Depot",Malad West,INC
+49,P North,Backward Class of Citizens (Women),"Madh Island, Darivali Village, Ambojwadi",Malad West,SHS
+50,P South,Backward Class of Citizens,"Bangur Nagar, Sunder Nagar, Mahesh Nagar, Udyog Nagar, Ram Nagar",Goregaon,BJP
+51,P South,General Category (Women),"Jayprakash Nagar, Hanuman Tekdi, Pahadi School, Virwani Industrial Estate",Jogeshwari East,SHS
+52,P South,Backward Class of Citizens (Women),"Yashodham Vidyalaya, Gokul Dham, Mali Nagar, Ram Nagar",Jogeshwari East,BJP
+53,P South,Scheduled Tribes,"Aarey Colony, Film City, Royal Palm, Unit No.22, Aarey Dairy, Mahanand Dairy, S.R.P.F",Jogeshwari East,SHS
+54,P South,General Category,"Pandurang Wadi, Sonawala Industry, Kama Industry, Churi Wadi, Goregaon Railway Station",Goregaon,SHS
+55,P South,General Category,"Jawahar Nagar, Mitha Nagar, Unnat Nagar, Piramal Nagar, Shree Nagar, Tilak Nagar, Siddharth Nagar",Goregaon,BJP
+56,P South,General Category (Women),"Motilal Nagar 2 & 3, Jijamata Nagar, Nutan Vidya Mandir",Goregaon,BJP
+57,P South,General Category,"Bhagatsingh Nagar, Laxmi Nagar",Goregaon,BJP
+58,P South,General Category,"Oshiwara Bus Depot, Goregaon Bus Depot, BEST Nagar, Motilal Nagar, Siddharth Nagar",Goregaon,BJP
+59,K West,General Category,"Versova, Sai Nagar, Versova Jetty",Varsova,SHS
+60,K West,General Category (Women),"Lokhandwala Complex, Metro Depot, RTO, Laxmi Industrial Estate",Varsova,BJP
+61,K West,General Category (Women),"MHADA Colony, Anand Nagar, Raigad Military School",Varsova,SHS
+62,K West,General Category,"Momin Nagar, Behram Baug, Oshivara, Shukla Estate",Varsova,IND
+63,K West,Backward Class of Citizens,"Veera Desai Industrial Estate, Jeevan Nagar, MHADA Colony, Sahakar Nagar",Varsova,BJP
+64,K West,General Category (Women),"Patel Estate, Shivalik Nagar, Patil Wadi, Khan Estate",Varsova,SHS
+65,K West,General Category,"Amboli, Ram Baug, Dhakoji Seth Pada, Dattaguru Nagar, Gilbert Hill",Andheri West,INC
+66,K West,General Category (Women),"Dhangar Wadi, Fidai Baug, Lohana Colony, Gaondevi Dongari",Andheri West,INC
+67,K West,General Category,"Gulmohor Colony, Mhada Colony, Four Banglow, Bhawans College",Andheri West,BJP
+68,K West,General Category,"Moragaon, Bharat Nagar , Seven Banglow",Varsova,BJP
+69,K West,Backward Class of Citizens,"Juhu Tara, Vitthal Nagar , Vallabh Nagar, Neharu Nagar",Andheri West,BJP
+70,K West,Backward Class of Citizens,"Irla, Azad Nagar, Prem Nagar, Mithibai College",Vile Parle,BJP
+71,K West,General Category (Women),"Juhu Airport, Daulat Nagar, Juhu Koliwada, Indira Nagar",Andheri West,BJP
+72,K North,Backward Class of Citizens (Women),"Ismail Yusuf College, Natwar Nagar, Bandrekar wadi, Laxmi Nagar",Jogeshwari East,BJP
+73,K North,General Category (Women),"Shyam Nagar, Majas Bus Depot, Jogeshwari Caves, Janata Colony",Jogeshwari East,SHS
+74,K North,General Category (Women),"Durga Nagar, Roop Nagar, Ganesh Nagar, Kamaal Amrohi Studio",Jogeshwari East,BJP
+75,K North,General Category,"Seven Hills Hospital, Marol Bus Depot, Kadam wadi, Marol, Vijay Nagar",Andheri East,SHS
+76,K North,Backward Class of Citizens,"Deval Talao, Seepz, Subhash Nagar, Marol Idustrial Estate Mahakali Caves",Andheri East,BJP
+77,K North,General Category (Women),"Income Tax Colony, Meghwadi, Indira Nagar, Kokan Nagar",Jogeshwari East,SHS
+78,K North,General Category (Women),"Bandra Plot, Jhula Maidan, Shivaji Nagar",Jogeshwari East,NCP
+79,K North,General Category (Women),"Shankar Wadi, Holly Spirit Hospital, Tolani College",Jogeshwari East,SHS
+80,K East,Backward Class of Citizens (Women),"M.V. College, Parsi Colony, Azad Nagar, Bima Nagar",Andheri East,BJP
+81,K East,General Category (Women),"Sher-E-Panjab Colony, Gundavali, M.I.D.C, Hanuman Nagar",Andheri East,BJP
+82,K East,Backward Class of Citizens (Women),"J.B. Nagar, Ashok Nagar, Ramlila Maidan, Sai Nagar, A.A.I. Colony",Andheri East,INC
+83,K East,General Category (Women),"Ambedkar Nagar, Bamanwada, P.& T. Colony, A.A.I Colony",Vile Parle,INC
+84,K East,General Category (Women),"Koldongari, Tejpal Scheme, Paranjape Scheme, Netaji Subhash Nagar",Vile Parle,BJP
+85,K East,Backward Class of Citizens,"Dahanukar College, Shastri Nagar, Ville Parle Police Station",Vile Parle,BJP
+86,K East,General Category,"Chhatrapati Shivaji International Airport , Sahar Village, Chimatpada",Vile Parle,INC
+87,H East,Backward Class of Citizens,"Hanuman Tekdi, Golibar, T.P.S. 3 ,Sen Nagar. V.N.Desai Hospital",Vile Parle,SHS
+88,H East,General Category (Women),"Aagripada, Vakola, Davari Nagar, Pratiksha Nagar, Shivaji Nagar",Kalina,SHS
+89,H East,General Category,"Lalbahadur Shastri Nagar, Gala College, Dhobi Ghat",Vile Parle,SHS
+90,H East,General Category,"Kalina, P.& T. Colony , Korve Nagar, I.A. Staff Quarters",Kalina,INC
+91,H East,Backward Class of Citizens,"Vidya Nagari, Kole Kalyan Village, Yashwant Nagar, Police Traning Ground",Kalina,SHS
+92,H East,General Category,"M.M.R.D.A Ground, BKC, Dhyaneshwar Nagar, Bharat Nagar",Bandra East,AIMIM
+93,H East,Scheduled Caste,"Government Colony, M.I.G. Colony, Dr,Babasaheb Ambedkar Udyan, Gandhi Nagar",Bandra East,SHS
+94,H East,General Category (Women),"Golibar, Raje Sambhaji Vidyalaya , Jawahar Nagar",Bandra East,SHS
+95,H East,Backward Class of Citizens,"Kherwadi, Shivaji Garden, Government Technical College, Nirmal Nagar",Bandra East,SHS
+96,H East,General Category (Women),"Bandra Terminus, Behrampada, Garib Nagar, Bandra Court",Bandra East,SHS
+97,H West,General Category (Women),"Khira Nagar, Muktanand Park, Navyug Colony, MSEB Colony, Santacruz Bus Depot",Andheri West,BJP
+98,H West,General Category,"Wellington Gymkhana, Dr.Ambedkar Nagar, Khar Gymkhana, Rotary Park",Bandra West,BJP
+99,H West,General Category,"Khar Danda, Danda Village, Govind Nagar, Koliwada",Bandra West,SHS
+100,H West,Backward Class of Citizens (Women),"Pali Village, Patwardhan Park, Union Park , Pali Hill",Bandra West,BJP
+101,H West,General Category (Women),"Bandra Talao, National Liabrary , Chimbai Village, Dr. Bhaba Hospital",Bandra West,INC
+102,H West,General Category,"Santosh Nagar, Bandra Reclaimation, Bandra Bus Depot, ONGC Colony",Bandra West,IND
+103,T,General Category (Women),"Tulsi Lake, Veenanagar, Ghatipada",Mulund,BJP
+104,T,General Category,"Tambe Nagar, Indira Nagar, Siddharth Nagar",Mulund,BJP
+105,T,Backward Class of Citizens (Women),"Gavanpada, Nilamnagar, Sajjanwadi, Patilnagar, Dr. Ambedkar nagar",Mumbra-Kalwa,BJP
+106,T,General Category,"Hariom Nagar, MHADA Colony, Dumping Salt Lake, Tata Colony, Navghar",Mumbra-Kalwa,BJP
+107,T,General Category,"Mulund BEST Bus Depot, St. Pious Colony",Mulund,BJP
+108,T,Backward Class of Citizens (Women),"Rahul Nagar, Moti Nagar, Hanumanpada, Asha Nagar",Mulund,BJP
+109,S,General Category,"Bhandup Complex, Tulshetpada, Khindipada, Tembipada, Bhandup-Tansa Pipeline",Bhandup West,SHS
+110,S,General Category (Women),"Rajiv Gandhi Nagar, M.M.R.D.A.Colony, Subhash Nagar, Bhandup Sonapur",Bhandup West,INC
+111,S,Backward Class of Citizens,"Kirti Nagar, Bhavani Nagar, Tata Nagar, Shyam Nagar, Datar Colony, Sai Nagar, Rukhmini Nagar",Vikhroli,BJP
+112,S,General Category (Women),"Nirmal Nagar, Jaydeosing Nagar, Panjabi Colony, Ram Nagar, Dina Bama Estate, Ambedkar Nagar, M.M.R.D.A. Colony",Vikhroli,BJP
+113,S,Backward Class of Citizens,"Milind Nagar, Gaondevi (Bhandup west ward), Sarvoday Nagar, St.Anthony Church, Sharad Industrial Estate",Bhandup West,SHS
+114,S,General Category (Women),"Kranti Nagar, Anand Nagar, Mata Ramabai Ambedkar Nagar, Sarveshwar Hospital, S.V.B. College of Pharmacy",Bhandup West,SHS
+115,S,General Category (Women),"Kokan Nagar, Samarth Nagar, Jamil Nagar, Pathan Colony, Utkarsh Nagar, Maharashtra Nagar",Bhandup West,SHS
+116,S,General Category (Women),"Hanuman Tekadi, New Colony, Mahatma Jyotiba Phule Nagar, Holy Trinity Church",Bhandup West,INC
+117,S,Backward Class of Citizens (Women),"Kanjur Village, N.C.H.Colony, Mirashi Nagar, Indira Nagar",Vikhroli,SHS
+118,S,Scheduled Caste (Women),"Kannamwar Nagar 1&2, Togare Nagar, Hanuman Nagar, Dr.B.R.Ambedkar Bhavan, Asmita College of Arts & Comm",Vikhroli,SHS
+119,S,General Category,"Bharat Nagar, Rajiv Gandhi Nagar, Vikhroli Vidyalaya, Ashok Nagar, Jay Bhavani Chawl, Kalaghoda Ramwadi",Vikhroli,NCP
+120,S,General Category,"Surya Nagar, Chandan Nagar, Godrej Hill site Colony, Lokmanya Nagar, Cipla Co",Vikhroli,SHS
+121,S,Scheduled Tribes (Women),"IIT Powai, Paspoli, Mayurnagar, Powai Lake, Morarji nagar, Ultan Pada",Bhandup West,SHS
+122,S,General Category,"Hiranandani Garden, Sainath Nagar, Punchkutir Ganesh Nagar, MHADA Colony, Jalvayu Vihar, Ramabai Ambedkar Nagar",Vikhroli,BJP
+123,N,General Category,"Hanuman Nagar, Vikhroli Parksite",Ghatkopar West,IND
+124,N,General Category (Women),"Varsha Nagar, Parksite Colony, Phirozshah Godrej Co., R.City Mall",Vikhroli,NCP
+125,N,General Category,"Ramabai Colony, Godrej Company, Sambhaji Park, Godrej Colony, Vikhroli Village",Ghatkopar East,SHS
+126,N,General Category (Women),"Jagdusha Nagar, Indira Nagar, Sainath Nagar, Nityanand Nagar, Damodar Park, NABARD Colony, Adony Compound",Ghatkopar West,MNS
+127,N,General Category (Women),"Ram Nagar, Bhim Nagar, Siddharth Nagar, Kajrolkar Society",Ghatkopar West,SHS
+128,N,Backward Class of Citizens (Women),"Barve Nagar, Kajupada, Gandhi Nagar, Pawar Chawl",Ghatkopar West,SHS
+129,N,Backward Class of Citizens (Women),"Chirag Nagar, Azadnagar, Maneklal Estate",Ghatkopar West,BJP
+130,N,Backward Class of Citizens,"Colony, Naval Stores, Kapolwadi",Ghatkopar East,BJP
+131,N,General Category (Women),"Naidu Colony, MHADA Colony, Saibaba Nagar, Savitribai Phule Nagar",Ghatkopar East,NCP
+132,N,General Category (Women),"Somaiya College, O.N.G.C. Colony, Garodiya Nagar, Rajawadi Hospital",Ghatkopar East,BJP
+133,N,Scheduled Caste (Women),"Kamraj Nagar, Ramabai Ambedkar Nagar",Ghatkopar East,MNS
+134,M East,General Category (Women),"Rafiq Nagar, Indira Nagar, Kamala Nagar, Adarsh Nagar, Shivaji Nagar Bus Depot",Ghatkopar East,SP
+135,M East,Backward Class of Citizens,"Ramabai Nagar, Mohite Patil Nagar, Chikuwadi, Ekta Nagar, Mandala",Ghatkopar East,SHS
+136,M East,Backward Class of Citizens,"Adarsh Nagar Phase-II, Shivaji Nagar Terminus",Mankhurd Shivajinagar,SP
+137,M East,Backward Class of Citizens,"Shivaji Nagar, Noor-E-Elahi Masjid",Mankhurd Shivajinagar,SP
+138,M East,Backward Class of Citizens,"Raman Mama Nagar Phase – I, Metro Hospital, Shivaji Nagar Hospital, Municipal Urdu School",Anushakti Nagar,SP
+139,M East,General Category (Women),"Natvar Parekh Compound, Indian Oil Nagar, Lotus Colony, MHADA Colony, Shivaji Nagar Junction",Ghatkopar East,SP
+140,M East,Scheduled Caste,"Gautam Nagar, New Gautam Nagar, Nimoni Nagar, Tata Nagar, Deonar Slaughter House",Anushakti Nagar,NCP
+141,M East,Scheduled Caste,"Municipal Colony Sector 1, 2 and H-3 Block, Annabhau Sathe Nagar, Zakir Husain Nagar",Mankhurd Shivajinagar,INC
+142,M East,General Category (Women),"Lallubhai Compound, Jyotirling Nagar, P.M.G.Colony, Lale Amirchand Complex",Anushakti Nagar,SHS
+143,M East,General Category (Women),"Maharashtra Nagar, Cheeta Camp Sector A, B, F.and I, Cheeta Camp",Anushakti Nagar,SHS
+144,M East,General Category,"Deonar Village, Shivneri Nagar, Telecom Factory Colony, Amar Nagar, M.B.P.T.Colony, New Mandala, Mankhurdgaon, B.S.N.L. Telecom Factory",Anushakti Nagar,BJP
+145,M East,General Category,"Cheeta Camp Sector C,D, E, G, H, J and K Upper Trombay, Trombay Koliwada, Dhobighat, Datta Nagar, Shahaji Nagar, Paylipada",Anushakti Nagar,AIMIM
+146,M East,Scheduled Caste,"Anushakti Colony, Wadvaligoan, Sahyadri Nagar, Anushakti Nagar, B.A.R.C",Anushakti Nagar,SHS
+147,M East,Scheduled Caste (Women),"Tata Colony, R.C.F.Colony, B.P.C.L.Colony M.M.R.D.A.Colony, Ayodhya Nagar",Chembur,SHS
+148,M East,General Category,"H.P.Nagar, Bharat Nagar, Vishnu Nagar, Bharat Petroleum Refinary, Kala Chowki",Anushakti Nagar,SHS
+149,M West,General Category,"Tilak Nagar, Indira Nagar Zopadpatti, Cheddanagar, Pestamsagar Colony",Kurla,BJP
+150,M West,Backward Class of Citizens (Women),"Rahul Nagar, BMC Colony, Jyoti Nagar, New GaribJanta Nagar",Kurla,INC
+151,M West,Scheduled Caste (Women),"Sahakar Nagar, Thakkarbappa Colony, Vatsalabai Naik Nagar, Saibaba Nagar",Kurla,BJP
+152,M West,Scheduled Caste,"Postal Colony, Chembur Gaonthan, Jay Ambe Nagar, Mahadeowadi",Kurla,BJP
+153,M West,Backward Class of Citizens (Women),"Ghatla, Santosh Nagar, Vasant Nagar, Sambhaji Nagar",Chembur,SHS
+154,M West,General Category,"Chembur Colony, Collector Colony, Ashok Nagar",Kurla,BJP
+155,M West,Scheduled Caste (Women),"Mysore Colony, Mahul Village, Suman Nagar, Bharat Petroleum Refinary, BhaktiPark",Chembur,SHS
+156,L,General Category (Women),"Tunga Village, Udhyan Complex, Savarkar Nagar, Sakivihar, L & T Company",Chandivali,MNS
+157,L,General Category (Women),"Raheja Vihar, MHADA Colony, Sangharsh Nagar, Big Park, Chandivali Studio, Chandivali Lake",Ghatkopar West,SHS
+158,L,Backward Class of Citizens (Women),"Yadav Nagar, MHADA Colony, Tilak Nagar, MHADA Maidan",Chandivali,SHS
+159,L,General Category,"Yadav Nagar, Asalpha, Mohili, Subhash Nagar, Shivpremi Nagar, Azad Nagar",Ghatkopar West,BJP
+160,L,General Category,"Milind Nagar, Bhim Nagar, Narayan Nagar, Home guard Tranning Centre",Ghatkopar West,IND
+161,L,General Category,"Lokmanya Tilak Nagar, Krishna Nagar, Veer Savarkar Nagar, Netaji Nagar, Ashok Nagar, Lal Bahadur Shastri Nagar",Chandivali,SHS
+162,L,General Category,"Shivaji Nagar, Sathi D’souza Nagar, Spenta Residency Park, Airport Runway",Chandivali,INC
+163,L,General Category (Women),"Kajupada, Indira Nagar, Mayfair Industrial Area, Sakinaka",Chandivali,MNS
+164,L,General Category,"Premier Residency, Sanjay Nagar, Kamani, Premier Colony, Navpada",Ghatkopar East,BJP
+165,L,General Category,"Cristiangaon, Jay Ambika Nagar, Bhartiysa Nagar, Halavpool, Kohinoor Hospital",Chandivali,INC
+166,L,General Category,"Kranti Nagar, Sandesh Nagar, Wadia Colony, Kismat Nagar, Shanti Nagar, Chatrapati Shivaji Talao, Bailbazar, Kurla Bus Dept",Kalina,MNS
+167,L,Backward Class of Citizens (Women),"Vinoba Bhave Nagar, Buddha Colony, Brahmanwadi, Kurla ‘L’ ward office",Kurla,INC
+168,L,General Category,"Kalpana Nagar, Taximen’s Colony, Maharashtra Nagar, Kurla Metropoliten Court, Bhabha Hospital",Kurla,NCP
+169,L,General Category,"Nehrunagar, Kamgarnagar, Shivshaktinagar, Kurla Mother Dairy",Kurla,SHS
+170,L,Backward Class of Citizens (Women),"Qureshi Nagar, Takshashi Nagar, Rahul Nagar, G.T.B. Nagar, Everad Nagar, Ekta Nagar, Marathi Vigyan Parishad",Kurla,NCP
+171,L,Backward Class of Citizens,"MHADA Colony, Prem Nagar, Tadwadi, Samarth Nagar, Chunabhatti, Municipal Hospital",Kurla,SHS
+172,F North,General Category (Women),"L.T.Hospital, Sion Fort, Sion Talao Gandhi Market, Matunga Police Station",Sion Koliwada,BJP
+173,F North,General Category (Women),"Somaiyya Hospital, Mun.Kamgar Vasahat, Pratiksha Nagar, Shastri Nagar",Sion Koliwada,SHS
+174,F North,General Category (Women),"Wadala Truck Terminal, Vijay Nagar, Wadala R.T.O., Chandni Nagar",Sion Koliwada,BJP
+175,F North,General Category (Women),"Kokri Aagar, C.G.S.Colony, Sect 7, Motilal Nehru Nagar",Sion Koliwada,SHS
+176,F North,Backward Class of Citizens (Women),"Indira Nagar, G.T.B. Nagar, L.T.M.G. Hospital Quarters, Sardar Nagar",Sion Koliwada,INC
+177,F North,General Category (Women),"Punjabi Camp, Kane Nagar (North) Shanmukhanand Hall, Five Garden, Hindu Colony",Wadala,BJP
+178,F North,General Category,"Hindu Colony, Parsi Colony, Azad Nagar, Kohinoor Mills",Wadala,SHS
+179,F North,General Category (Women),"Shaikh Mishiri Dargah, Kane Nagar (South), B.P.T. Colony, Nadkarni Park",Sion Koliwada,INC
+180,F North,General Category (Women),"Dosti Arcade, Sangam Nagar Shiv Shankar Nagar, Ganesh Nagar",Sion Koliwada,SHS
+181,F North,General Category,"Korba Mithaghar, Shanti Nagar, Kherap Creek",Sion Koliwada,INC
+182,G North,Backward Class of Citizens,"Mahim Koliwada, Babasaheb Ambedkar Nagar, Mahim Makrand Society",Mahim,SHS
+183,G North,Scheduled Caste (Women),"Nature park, Dharavi Depot, Naik Nagar",Dharavi,INC
+184,G North,General Category (Women),"Laxmi Baug , Indira Nagar, Rajiv Gandhi Nagar, Shramik Vidhyapith",Dharavi,INC
+185,G North,General Category,"Estrella Battery, Rajiv Gandhi Nagar",Dharavi,SHS
+186,G North,Scheduled Caste (Women),"Mukund Nagar (East) , Dharavi Vilage (East)",Dharavi,SHS
+187,G North,Backward Class of Citizens,"Shahu Nagar, Dharavi Village, Navrang Compound, Shammi Nagar",Dharavi,SHS
+188,G North,General Category,"Seth Wadi, R. P. Nagar, Bhatia Nagar",Dharavi,NCP
+189,G North,Scheduled Caste (Women),"Hanuman Nagar, Labour Camp",Mahim,MNS
+190,G North,General Category,"Navjivan Colony, Wanjawadi, Geeta Nagar, V.S.N.L. Colony",Mahim,BJP
+191,G North,Backward Class of Citizens (Women),"Sidhivinayak Temple, Mahalaxmi Sindhi Colony, Shivaji Park",Mahim,SHS
+192,G North,General Category,"Dadar (W),Babasaheb Ambedkar Nagar, KamgarKrida Kendra",Mahim,SHS
+193,G South,Backward Class of Citizens,"Worli Vilage, B P T Colony, Prabhadevi",Worli,SHS
+194,G South,General Category,"Century Bazar, Century Mill, Prabhadevi",Worli,SHS
+195,G South,Backward Class of Citizens,"B. D. D.Chawl, Railway Colony, Lower Parel (W)",Worli,SHS
+196,G South,General Category (Women),"Worli Dairy, Mun Colony, Police Camp",Worli,SHS
+197,G South,General Category (Women),"Jijamata Nagar , Mahalaxmi Race Cource, Ramabai Nagar,Haji Ali",Worli,MNS
+198,G South,Backward Class of Citizens (Women),"Sun Mill Lane, Mafatlal Mill, Western Railway. Workshop Dhuru wadi, Gandhi nagar",Worli,SHS
+199,G South,General Category (Women),"Arthur Road Jail, Dhobi Ghat, Shanti Nagar,Adharsh Nagar",Worli,SHS
+200,F South,General Category,"Shindewadi Gautam Nagar, Naigaon B.D.D. Chawls, Rajaram Wadi",Wadala,SHS
+201,F South,General Category (Women),"Spring Mill Compound, Police Colony, B.P.T.Colony, Mhada Colony, B.P.C.L. Complex",Wadala,INC
+202,F South,General Category,"Parmanadwadi, Shivaji Nagar, Sewri (West)",Shivadi,SHS
+203,F South,General Category (Women),"Krishna Nagar, Railway Chawl, Vighnharta Sukhkarta Soc",Shivadi,SHS
+204,F South,General Category,"KEM Hospital, Mint Colony Ambewadi Lalbaug Market, Megh Wadi, Ganesh Galli",Shivadi,SHS
+205,F South,General Category (Women),"Abhyudaya Nagar, Jijamata Nagar, Dabholkar Adda, Kalachowky",Shivadi,SHS
+206,F South,General Category,"Sewri Fort, Brick Bundar, Bhim Nagar, Atal Setu",Shivadi,SHS
+207,E,General Category,"Kasturba Hospital, Byculla Railway Station, Dr.Compound",Byculla,BJP
+208,E,Backward Class of Citizens,"Frere Bundar, Jijamata Udyan, Ghodapdev, Thakkar Estate",Byculla,SHS
+209,E,General Category (Women),"Brittania Pumping Station, Ekta Nagar, Wadi Bunder, Anjir Wadi",Byculla,SHS
+210,E,General Category,"J J Hospital, Tadwadi, Mustafa Bazar",Byculla,INC
+211,E,General Category,"Madan Pura, New Nagpada, Byculla.Fire Brigade",Byculla,SP
+212,E,General Category (Women),R.T.O. Colony Byculla (West) Y.M.C.A.Ground,Byculla,ABHS
+213,E,General Category (Women),"Kamathipura, Kazipura, Sidharth Nagar, Chota Sonapur",Mumbadevi,INC
+214,D,General Category,"Mahalaxmi Mandir, Jaslok Hospital, Tardeo, Gowalia Tank, Janta Nagar",Malabar Hill,BJP
+215,D,Scheduled Caste,"Welington Sports Club, R.T.O. Chikalwadi, Bhatia Hospital, Tulsiwadi, Bane Compound, Talmiki Wadi",Malabar Hill,SHS
+216,D,Backward Class of Citizens (Women),"B.I.T. Chawls, Navjivan Society, Dalal Estate",Mumbadevi,INC
+217,D,General Category,"August Kranti Maidan, Gavdevi, Girgaum Chowpaty, Papanas Wadi, Shapur Baug",Malabar Hill,BJP
+218,D,General Category (Women),"Sikka Nagar, Mangal Wadi, Kranti Nagar, Gaiwadi, Opera House, Mafatlal Swimming Pool",Malabar Hill,BJP
+219,D,Backward Class of Citizens,"Kamala Nehru Park, Raj Bhavan, Teen Batti, Malabar Hill, Simla Nagar, Hyderabad Estate",Malabar Hill,BJP
+220,C,General Category (Women),"Null Bazar, Gulal Wadi",Mumbadevi,BJP
+221,C,General Category,"Phanaswadi, Bhuleshwar, Lohar Chawl, Vitthal Wadi, Zaveri Bazar",Colaba,BJP
+222,C,Backward Class of Citizens,"Dhobi Talav, Sonapur, Chandan Wadi Gymkhana, Thakurdwar, Cheul Wadi",Colaba,BJP
+223,B,Backward Class of Citizens,"Umarkhadi, Dana Bundar, Princess Dock, Wadi Bundar, Ferry Wharf (Bhaucha Dhakka)",Mumbadevi,INC
+224,B,General Category (Women),"Victoria Dock, Bengali Pura Koliwada, Mandvi, Paydhuni",Colaba,INC
+225,A,General Category,"Fort, Taj Mahal Hotel, Gateway Of India, BPT JETTY",Colaba,SHS
+226,A,Backward Class of Citizens,"Nariman Point, Machhimar Nagar, Ganeshmurti Nagar",Colaba,BJP
+227,A,General Category (Women),"Geeta Nagar, Afghan Church Navy Nagar, Sea Cadet Jetty",Colaba,BJP
