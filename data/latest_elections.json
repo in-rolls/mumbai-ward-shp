@@ -1,0 +1,32 @@
+{
+  "verified_as_of": "2026-11-25",
+  "scope": "Latest completed municipal election geography; Assembly boundaries and superseded ward schemes excluded.",
+  "cities": [
+    {
+      "city": "mumbai",
+      "election_date": "2026-01-15",
+      "ward_count": 227,
+      "status": "available_derived",
+      "working_dataset": "mumbai_electoral_2025_pdf",
+      "source": "https://mahasec.maharashtra.gov.in/Site/Upload/Pdf/Municipal%20Corporations%20final%20party%20wise%20position.pdf"
+    },
+    {
+      "city": "navi_mumbai",
+      "election_date": "2026-01-15",
+      "ward_count": 28,
+      "councillor_seats": 111,
+      "status": "pending_correct_boundaries",
+      "working_dataset": null,
+      "source": "https://mahasec.maharashtra.gov.in/Site/Upload/Pdf/Municipal%20Corporations%20final%20party%20wise%20position.pdf"
+    },
+    {
+      "city": "delhi",
+      "latest_general_election_date": "2022-12-04",
+      "ward_count": 250,
+      "status": "pending_correct_boundaries",
+      "working_dataset": null,
+      "source": "https://sec.delhi.gov.in/sec/about-sec-delhi",
+      "note": "2025 municipal by-elections do not make the superseded 2017 ward scheme eligible."
+    }
+  ]
+}
